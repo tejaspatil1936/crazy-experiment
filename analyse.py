@@ -71,7 +71,7 @@ def show(name, s):
 if __name__ == "__main__":
     folder = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE / "results" / "games"
     out = {}
-    for c in ("named", "forced", "hidden", "control"):
+    for c in ("main", "rude", "ai_guest", "volunteer", "hidden"):
         out[c] = summarise(load(c, folder))
         show(c, out[c])
     if len(sys.argv) == 1:
